@@ -1,0 +1,16 @@
+senaryo_id,ad,basiklik_mm,k_yay_N_mm,c_amortisor_Ns_m,kutle_kg,beklenen_durum
+S01,Standart Binek (Stok),0,25,1800,320,Uygun
+S02,Hafif Alcaltma (20mm),20,32,2100,320,Uygun
+S03,Spor Yay + Uygun Amortisor (30mm),30,42,2600,320,Uygun
+S04,Presli Yay (35mm - Stok Sertlik),35,25,1800,320,Riskli
+S05,Spor Yay + Stok Amortisor (35mm),35,55,1600,320,Riskli
+S06,Asiri Basik / Kesik Yay (55mm),55,25,1700,320,Riskli
+S07,Coilover Dengeli Kurulum (35mm),35,55,3400,320,Uygun
+S08,Coilover Asiri Basik (50mm),50,70,4000,320,Riskli
+S09,Agir Sedan / Yuklu Arac (Stok),0,28,2100,400,Uygun
+S10,Yuklu Arac + 30mm Presli Yay,30,28,2100,400,Riskli
+S11,Hafif Hatchback Spor (25mm),25,38,2400,260,Uygun
+S12,Asiri Sert Amortisor,15,30,5200,320,Riskli
+S13,Hafif Yukseltme (-20mm),-20,26,1900,320,Uygun
+S14,Sinir Disi Basiklik (110mm),110,50,3000,320,Gecersiz
+S15,Hatali Girdi (Negatif Yay),20,-15,1800,320,Gecersiz
